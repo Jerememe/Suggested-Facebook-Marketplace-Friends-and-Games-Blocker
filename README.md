@@ -4,7 +4,7 @@ A small Chrome extension that hides recommendation areas on Facebook Marketplace
 Friends, and Games. Facebook sidebars and normal search controls remain
 available. Marketplace search results remain available too.
 
-Marketplace search listings with text about women's clothing, dresses, costumes,
+Also hides Marketplace search listings with text about women's clothing, dresses, costumes,
 and related terms are hidden. The optional photo filter can also hide listings
 whose images depict women or girls.
 
