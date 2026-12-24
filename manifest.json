@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Facebook Recommendation Blocker",
+  "version": "1.1.0",
+  "description": "Hides Facebook recommendation feeds and filters Marketplace listings.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.facebook.com/marketplace*",
+        "https://facebook.com/marketplace*",
+        "https://www.facebook.com/friends*",
+        "https://facebook.com/friends*",
+        "https://www.facebook.com/gaming/play*",
+        "https://facebook.com/gaming/play*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
