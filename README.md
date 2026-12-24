@@ -5,8 +5,7 @@ Friends, and Games. Facebook sidebars and normal search controls remain
 available. Marketplace search results remain available too.
 
 Also hides Marketplace search listings with text about women's clothing, dresses, costumes,
-and related terms are hidden. The optional photo filter can also hide listings
-whose images depict women or girls.
+and related terms are hidden. 
 
 ## Install in Chrome
 
